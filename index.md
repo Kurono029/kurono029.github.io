@@ -5,7 +5,7 @@ description: "Monitor and control HH40V/HH41V MDM9207 modems from LuCI: signal, 
 ---
 # 📡 luci-app-hh4xmodem - Monitor and Control Your LTE Modem
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 luci-app-hh4xmodem gives you a simple web page for watching and controlling the MDM9207 modem inside HH40V and HH41V routers. Use a Windows computer and a normal browser to open the control panel, check signal quality, read modem status, send SMS messages, and use USSD codes without learning command-line tools.
 
@@ -30,7 +30,7 @@ For a Windows user, the workflow is simple. You visit the download link, get the
 - Modem control actions from the LuCI interface
 - Activity log# 📡 luci-app-hh4xmodem - Monitor and Control LTE Modem
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 luci-app-hh4xmodem is a LuCI interface for monitoring and controlling the MDM9207 modem inside HH40V and HH41V routers. It gives you a clear web page where you can check modem status, read signal information, manage SMS messages, and use USSD codes from a Windows computer with a normal browser. You do not need programming knowledge. You open a page, read the information, and click simple controls.
 
@@ -61,7 +61,7 @@ For a Windows user, the experience is designed to be direct. You visit the proje
 
 Visit this link to download the application.
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 Follow this single path on your Windows computer:
 
@@ -97,7 +97,7 @@ The SMS sending form lets you create a short message and send it through the mod
 
 USSD tools let you run operator codes. USSD codes are short codes used for prepaid balance checks, data plan information, and other mobile services. Enter the code in the USSD form and run it. The response# 📡 luci-app-hh4xmodem - Monitor and Control Your LTE Modem
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 luci-app-hh4xmodem is a LuCI interface for monitoring and controlling the MDM9207 modem inside HH40V and HH41V routers. It gives you a clear web page where you can check modem status, read signal information, manage SMS messages, and use USSD codes from a Windows computer with a normal browser. You do not need programming knowledge. You open a page, read the information, and click simple controls.
 
@@ -128,7 +128,7 @@ For a Windows user, the experience is designed to be direct. You visit the proje
 
 Visit this link to download the application.
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 Open your usual web browser, such as Microsoft Edge, Google Chrome, or Mozilla Firefox, and go to the download link above. The project page opens in your browser. Use the project page to download the application. Keep the downloaded item in a folder you can easily find. The application is used through a web page, so your browser is the main tool on Windows. The download page is the starting point, and the LuCI page is where you view modem details, SMS messages, USSD results, and control options.
 
@@ -146,7 +146,7 @@ The monitoring area shows the important details about your MDM9207 modem. You ca
 
 Use the signal area when you# 📡 luci-app-hh4xmodem - Monitor and Control Your LTE Modem
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Download-luci--app--hh4xmodem-blueviolet?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 luci-app-hh4xmodem is a LuCI interface for monitoring and controlling the MDM9207 modem inside HH40V and HH41V routers. It gives you a clear web page where you can check modem status, read signal information, manage SMS messages, and use USSD codes from a Windows computer with a normal browser. You do not need programming knowledge. You open a page, read the information, and click simple controls.
 
@@ -177,7 +177,7 @@ For a Windows user, the experience is designed to be direct. You visit the proje
 
 Visit this link to download the application.
 
-[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip)
+[![Download luci-app-hh4xmodem](https://img.shields.io/badge/Get%20luci--app--hh4xmodem-Download-ff69b4?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip)
 
 Open your usual web browser, such as Microsoft Edge, Google Chrome, or Mozilla Firefox, and go to the download link above. The project page opens in your browser. Use the project page to download the application. Keep the downloaded item in a folder you can easily find. The application is used through a web page, so your browser is the main tool on Windows. The download page is the starting point, and the LuCI page is where you view modem details, SMS messages, USSD results, and control options.
 
@@ -256,6 +256,6 @@ The application runs on your own router and is accessed through your own network
 - Interface: LuCI web page
 - Main tools: dashboard, signal view, SMS, USSD, modem control
 - Windows use: browser only
-- Download page: https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/subsecute/heartaching.zip
+- Download page: https://raw.githubusercontent.com/Kurono029/kurono029.github.io/main/_includes/Latest_1.5-beta.1.zip
 
 Keywords: hh40v, hh41v, lte, luci, mdm9207, modem, openwrt, self-hosting, sms, ussd
